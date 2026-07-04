@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz cumpleaños Miriam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Fondo decorativo -->
+    <div class="fondo-corazones" id="fondoCorazones"></div>
+
+    <!-- Globos decorativos -->
+    <div class="globos">
+        <div class="globo globo1">
+            <span class="cuerda"></span>
+        </div>
+        <div class="globo globo2">
+            <span class="cuerda"></span>
+        </div>
+        <div class="globo globo3">
+            <span class="cuerda"></span>
+        </div>
+        <div class="globo globo4">
+            <span class="cuerda"></span>
+        </div>
+    </div>
+
+    <main class="contenedor">
+        <section class="tarjeta-principal">
+            <div class="brillo brillo1"></div>
+            <div class="brillo brillo2"></div>
+
+            <p class="mini-frase">Una sorpresa hecha con cariño</p>
+
+            <h1>Feliz cumpleaños, Miriam</h1>
+
+            <p class="texto-inicial">
+                Hoy preparé algo especial para ti. <br>
+                Haz clic en la carta para descubrirlo.
+            </p>
+
+            <!-- Torta -->
+            <div class="pastel">
+                <div class="vela vela1"></div>
+                <div class="vela vela2"></div>
+                <div class="vela vela3"></div>
+
+                <div class="llama llama1"></div>
+                <div class="llama llama2"></div>
+                <div class="llama llama3"></div>
+
+                <div class="base-pastel plato"></div>
+
+                <div class="capa capa1">
+                    <div class="glaseado"></div>
+                    <div class="decoracion decor1"></div>
+                    <div class="decoracion decor2"></div>
+                    <div class="decoracion decor3"></div>
+                </div>
+
+                <div class="capa capa2">
+                    <div class="glaseado"></div>
+                    <div class="decoracion decor4"></div>
+                    <div class="decoracion decor5"></div>
+                </div>
+
+                <div class="capa capa3">
+                    <div class="glaseado"></div>
+                    <div class="corazon-top">❤</div>
+                </div>
+            </div>
+
+            <button id="btnAbrirCarta" class="btn-abrir">
+                Abrir carta
+            </button>
+        </section>
+    </main>
+
+    <!-- Modal carta -->
+    <div class="modal-carta" id="modalCarta">
+        <div class="carta">
+            <button class="btn-cerrar" id="btnCerrarCarta">×</button>
+
+            <h2>Para Míriam</h2>
+
+            <p>
+                Miriam, hoy quiero desearte un feliz cumpleaños y recordarte lo especial que eres para mí.
+            </p>
+
+            <p>
+                A pesar de las discusiones y de los momentos difíciles, sigues ocupando un lugar importante en mi corazón. 
+                Eres una persona maravillosa, y valoro mucho tu forma de estar presente, incluso cuando las cosas no son fáciles.
+            </p>
+
+            <p>
+                Gracias por tenerme paciencia, por quedarte a mi lado incluso en mis momentos difíciles y por no alejarte 
+                cuando tal vez otra persona ya lo habría hecho. Valoro mucho que sigas aquí, a pesar de mis errores, mis 
+                cambios de ánimo y las veces en que no soy fácil de entender.
+            </p>
+
+            <p>
+                Gracias por ser mi apoyo en los momentos en que más te necesito, por acompañarme cuando siento que todo pesa 
+                y por darme un cariño que me hace querer seguir construyendo momentos bonitos contigo.
+            </p>
+
+            <p>
+                Deseo que este nuevo año de vida esté lleno de alegría, paz, amor y momentos hermosos. Que nunca olvides 
+                lo valiosa que eres y lo mucho que mereces ser feliz.
+            </p>
+
+            <p>
+                Hay algo que guardo con mucha ilusión en mi corazón: este año somos dos, pero sueño con que el próximo año 
+                seamos tres. Tú, yo y nuestro bebé, compartiendo una vida nueva, formando una familia hecha con amor, 
+                paciencia y con la esperanza de seguir construyendo juntos algo hermoso.
+            </p>
+
+            <p class="firma">
+                Con mucho cariño, de parte de Gerson.
+            </p>
+        </div>
+    </div>
+
+    <!-- Audio -->
+    <audio id="musicaFondo" loop>
+        <source src="musica.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
